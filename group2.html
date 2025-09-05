@@ -1,0 +1,58 @@
+<script>
+
+
+let countries = ['USA', 'Canada', 'UK', 'Australia', 'Germany', 'France', 'India', 'China', 'Japan', 'Brazil'];
+let first = countries[0];
+let last = countries[9];
+console.log(first, last);
+
+
+let slicedCountries = countries.slice(1, 4);
+console.log(slicedCountries);
+
+
+let totalCountries = countries.length;
+console.log(totalCountries);
+
+
+
+</script>
+
+
+<script>
+
+    let numbers = [2, 4, 6, 8, 10];
+    numbers[0] = 100; 
+    numbers[4] = 500;
+    console.log(numbers);
+
+    for (let i = 0; i < numbers.length; i++) {
+        numbers[i] = numbers[i] * numbers[i];
+    }
+    console.log("New Array:", numbers);
+
+
+</script>
+
+<script>
+
+    let animals = ["eagle", "owl"];
+    animals.splice(1, 0, "fox");
+    console.log(animals);
+
+    animals.splice(animals.length -1,1);
+    console.log(animals);
+
+    let middle = animals.slice(1,3);
+    console.log(middle);
+
+    let merge = animals.concat(["eagle", "owl"]);
+    console.log(merge);
+
+    let foxIndex = merge.indexOf("fox");
+    if (foxIndex !== -1) {
+    }else{
+        foxIndex = "Not found";
+    }
+    console.log(foxIndex);
+</script>
